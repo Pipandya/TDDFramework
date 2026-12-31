@@ -1,18 +1,29 @@
 {
   "name": "tddframework",
   "version": "1.0.0",
+  "type": "module",
   "description": "",
   "main": "index.js",
-  "scripts": {},
+  "scripts": {
+    "regression": "npx playwright test",
+    "clientRun": "npx playwright test tests/ClientAppPO.spec.js",
+    "webTests": "npx playwright test --grep @Web",
+    "APITests": "npx playwright test --grep @API"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "devDependencies": {
+    "@azure/identity": "^4.14.1",
+    "@azure/playwright": "^1.1.6",
     "@playwright/test": "^1.64.0",
-    "@types/node": "^26.6.4"
+    "@types/node": "^26.6.4",
+    "allure-commandline": "^2.46.2",
+    "allure-playwright": "^3.16.0",
+    "typescript": "^7.1.2"
   },
   "dependencies": {
     "csv-parse": "^7.0.3",
-    "xlsx": "^0.18.5"
+    "exceljs": "^4.4.0"
   }
 }
